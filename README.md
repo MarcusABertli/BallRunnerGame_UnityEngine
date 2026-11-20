@@ -1,5 +1,8 @@
 # Ball Runner Game
 
+![Unity](https://img.shields.io/badge/Unity-6000.3.6f1-000000?logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
+
 A fast-paced, infinite runner style game built with Unity. The objective is to control a ball, navigate through an endless path of platforms, and collect gems to maximize your score.
 
 ## Gameplay
